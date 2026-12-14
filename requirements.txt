@@ -1,0 +1,8 @@
+# 生图所需依赖（Python 3.10；CUDA 版 torch 请按本机 CUDA 版本单独安装）
+torch>=2.0.0
+diffusers>=0.41.0
+transformers>=5.0.0
+accelerate>=0.30.0
+safetensors>=0.4.0
+huggingface_hub>=1.32.0
+Pillow>=10.0.0

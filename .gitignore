@@ -1,0 +1,23 @@
+# ===== 模型权重（约 2GB，绝对不要提交）=====
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# ===== 生成的图片 =====
+output/
+
+# ===== 缓存与临时文件 =====
+__pycache__/
+*.pyc
+.cache/
+*.part
+*.tmp
+
+# ===== 系统/编辑器 =====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
