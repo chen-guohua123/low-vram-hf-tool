@@ -4,6 +4,8 @@
 
 > 本仓库只放脚本、配置与文档。**不含模型权重**（约 2GB，不适合放进 Git 仓库），需自行下载后放到 `models` 文件夹。
 
+> **定位说明**：本工具与模型仅供个人学习与娱乐使用，非生产级方案。受 4GB 显存与单一 SD1.5 模型（ChilloutMix）限制，出图分辨率、细节与可控性均有限，**不适合商业用途**；模型权重遵循原作者许可证（ChilloutMix 明确禁止商用）。
+
 ## 目录结构
 
 ```
@@ -109,6 +111,8 @@ models\ChilloutMix-ni-fp16.safetensors
 A ready-to-use local text-to-image toolkit: scripts, configs and docs are all here — you only need to bring one ~2 GB model file. Double-click a `.bat` and you are generating images, fully offline. Tuned for consumer GPUs with 4 GB of VRAM (tested on an RTX 3050 Laptop).
 
 > This repo contains only scripts, configs and docs. **No model weights included** (~2 GB, not suitable for a Git repo). Download the model yourself and place it in the `models` folder.
+
+> **Scope & limitations**: For personal study and entertainment only — not a production-grade solution. Constrained by 4 GB VRAM and a single SD1.5 model (ChilloutMix), output resolution, detail and controllability are limited. **Not for commercial use**; the model remains subject to the original author's license (ChilloutMix explicitly prohibits commercial use).
 
 ## Directory Structure
 
