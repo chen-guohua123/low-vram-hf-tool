@@ -15,7 +15,9 @@ low-vram-hf-tool/
 ├── 双击批量生图.bat            批量示例：一次出 3 张示例图
 ├── quick_gen.py                交互式生图主脚本
 ├── run_sd15.py                 批量生图脚本
+├── prepare_model.py            一键下载模型（调用 huggingface-cli）
 ├── models/                     ★ 把模型文件放到这里（见下方步骤 2）
+│   ├── README.md               模型目录说明
 │   └── ChilloutMix-ni-fp16.safetensors   （需自行下载，约 2GB）
 ├── config/                     SD1.5 离线配置（已随代码提供，勿删勿改）
 └── output/                     生成的图片（运行后自动创建）
@@ -43,12 +45,15 @@ models\ChilloutMix-ni-fp16.safetensors
 
 下载方式任选其一：
 
+- **一键下载（推荐）**：`python prepare_model.py`，自动下载并校验（底层调用 `huggingface-cli`，需先 `pip install -U huggingface_hub`）。
 - 命令行（需先装 `huggingface-cli`）：
   ```
   huggingface-cli download AnonPerson/ChilloutMix ChilloutMix-ni-fp16.safetensors --local-dir models
   ```
 - 或浏览器打开下载地址手动下载后拖进 `models` 文件夹：
   `https://huggingface.co/AnonPerson/ChilloutMix/resolve/main/ChilloutMix-ni-fp16.safetensors`
+
+> 国内网络慢可先设镜像：`set HF_ENDPOINT=https://hf-mirror.com`，三种方式都适用。详见 `models/README.md`。
 
 > 注意：另一个常见的 `swl-models/chilloutmix` 文件是坏的（权重被缩小，只能出噪声），**不要用**。
 
@@ -116,7 +121,9 @@ low-vram-hf-tool/
 ├── 双击批量生图.bat             Batch example: generate 3 sample images at once
 ├── quick_gen.py                Interactive image-generation script
 ├── run_sd15.py                 Batch image-generation script
+├── prepare_model.py            One-click model download (wraps huggingface-cli)
 ├── models/                     ★ Put the model file here (see Step 2)
+│   ├── README.md               Notes about the model folder
 │   └── ChilloutMix-ni-fp16.safetensors   (download yourself, ~2 GB)
 ├── config/                     SD1.5 offline configs (included, do not delete or modify)
 └── output/                     Generated images (created automatically on first run)
@@ -144,12 +151,15 @@ models\ChilloutMix-ni-fp16.safetensors
 
 Either download method works:
 
+- **One-click (recommended)**: `python prepare_model.py` — downloads and verifies automatically (wraps `huggingface-cli`; install first with `pip install -U huggingface_hub`).
 - Command line (requires `huggingface-cli` installed):
   ```
   huggingface-cli download AnonPerson/ChilloutMix ChilloutMix-ni-fp16.safetensors --local-dir models
   ```
 - Or open the URL in a browser, download the file manually and drop it into `models`:
   `https://huggingface.co/AnonPerson/ChilloutMix/resolve/main/ChilloutMix-ni-fp16.safetensors`
+
+> On slow networks, set a mirror first: `set HF_ENDPOINT=https://hf-mirror.com` — works for all three methods. See `models/README.md` for details.
 
 > Note: the other common variant `swl-models/chilloutmix` is broken (weights are downscaled and produce only noise). **Do not use it.**
 
